@@ -1,0 +1,4 @@
+[14-Jan-2026 15:05:05 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\Request" not found in /home/congoles/l-wifibok-admin.congoleseyouth.cd/_ide_helper.php:23243
+Stack trace:
+#0 {main}
+  thrown in /home/congoles/l-wifibok-admin.congoleseyouth.cd/_ide_helper.php on line 23243
